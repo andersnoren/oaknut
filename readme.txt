@@ -3,10 +3,17 @@ Contributors: Anlino
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
 Requires at least: 6.1
 Requires PHP: 5.6
-Tested up to: 6.5
+Tested up to: 7.1
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+A block theme for creating Linktree-esque profile pages.
+
+
+== Description ==
+
+Oaknut is a block theme designed to help you create Linktree-esque profile pages. Get up and running quickly with one of the 23 prebuilt theme styles, or create your own design with the 14 fonts and 8 button styles included in the theme. Oaknut is built to be fast, easy to use, and fun!
 
 
 == Installation ==
@@ -14,6 +21,21 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 1. Make sure you're running WordPress 6.1 or later.
 2. Upload the theme.
 3. Activate the theme.
+
+
+== Frequently Asked Questions ==
+
+= Where can I get support? =
+Post your question in the Oaknut support forum on WordPress.org: https://wordpress.org/support/theme/oaknut/
+
+= Where can I request a feature or report a bug? =
+Open an issue in the Oaknut GitHub repository: https://github.com/andersnoren/oaknut
+
+
+== Copyright ==
+
+Oaknut WordPress Theme, Copyright 2022-2026 Anders Norén
+Oaknut is distributed under the terms of the GNU GPL.
 
 
 == Licenses ==
@@ -74,6 +96,12 @@ Source: https://fonts.google.com/specimen/Space+Grotesk
 
 == Changelog ==
 
+Version 1.0.3 (2026-11-03)
+-------------------------
+- Tested with WordPress 7.1.
+- Added the Requires at least header to style.css.
+- Added Description, FAQ, Copyright and Upgrade Notice sections to the readme.
+
 Version 1.0.2 (2024-05-03)
 -------------------------
 - Updated stylesheet enqueue to make sure the parent theme stylesheet is loaded even when a child theme is active.
@@ -84,3 +112,9 @@ Version 1.0.1 (2023-08-21)
 
 Version 1.0 (2022-11-02)
 -------------------------
+
+
+== Upgrade Notice ==
+
+= 1.0.3 =
+Tested with WordPress 7.1.
