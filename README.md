@@ -1,13 +1,22 @@
 # Oaknut
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/oaknut?label=WordPress.org)](https://wordpress.org/themes/oaknut/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/oaknut)](https://wordpress.org/themes/oaknut/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/oaknut)](https://wordpress.org/support/theme/oaknut/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 6.1+](https://img.shields.io/badge/WordPress-6.1%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 5.6+](https://img.shields.io/badge/PHP-5.6%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-WordPress.org%20preview-1f1f1f)](https://wp-themes.com/oaknut/)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=oaknut)
+
 Oaknut is a block theme designed to help you create Linktree-esque profile pages. Get up and running quickly with one of the 23 prebuilt theme styles, or create your own design with the 14 fonts and 8 button styles included in the theme. Oaknut is built to be fast, easy to use, and fun!
 
 ![Oaknut](https://github.com/andersnoren/oaknut/blob/main/screenshot.png)
 
-You will soon be able to download the latest stable release of Oaknut [from WordPress.org](https://wordpress.org/themes/oaknut/).
+You can download the latest stable release of Oaknut [from WordPress.org](https://wordpress.org/themes/oaknut/).
 
 ## Installing Oaknut
-1. Download the latest stable version of Oaknut through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Oaknut”. You can also download it from [WordPress.org](https://wordpress.org/themes/oaknut/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
