@@ -46,9 +46,11 @@ a { text-underline-offset: .15em; }
 
 .wp-block-button.is-style-oaknut-drop-shadow .wp-block-button__link,
 .is-style-oaknut-drop-shadow .wp-block-social-link {
-	border: 2px solid;
+	/* Style variations can set a different border and shadow color than the text. */
+	--oaknut-button-accent: var( --wp--custom--color--button-accent, currentColor );
+	border: 2px solid var( --oaknut-button-accent );
 	box-sizing: border-box;
-	box-shadow: 0 1px currentColor, 0 2px currentColor, 0 3px currentColor, 0 4px currentColor, 0 5px currentColor, 0 6px currentColor;
+	box-shadow: 0 1px var( --oaknut-button-accent ), 0 2px var( --oaknut-button-accent ), 0 3px var( --oaknut-button-accent ), 0 4px var( --oaknut-button-accent ), 0 5px var( --oaknut-button-accent ), 0 6px var( --oaknut-button-accent );
 }
 
 /* Block Style: Angle Shape */ 

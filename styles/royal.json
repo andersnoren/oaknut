@@ -1,9 +1,9 @@
 {
-    "title": "Royal",
+	"title": "Royal",
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
-    "version": 2,
-    "settings": {
-        "color": {
+	"version": 2,
+	"settings": {
+		"color": {
 			"palette": [
 				{
 					"slug": "foreground",
@@ -16,13 +16,18 @@
 					"name": "Background"
 				}
 			]
+		},
+		"custom": {
+			"color": {
+				"button-accent": "var(--wp--preset--color--foreground)"
+			}
 		}
-    },
+	},
 	"styles": {
 		"blocks": {
 			"core/social-links": {
 				"color": {
-					"text": "white"
+					"text": "var(--wp--preset--color--background)"
 				}
 			}
 		},
@@ -30,7 +35,7 @@
 			"button": {
 				"color": {
 					"background": "white",
-					"text": "var(--wp--preset--color--foreground)"
+					"text": "var(--wp--preset--color--background)"
 				}
 			}
 		},
