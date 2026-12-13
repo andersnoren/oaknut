@@ -9,7 +9,7 @@
 [![Demo](https://img.shields.io/badge/demo-oaknut.andersnoren.se-1f1f1f)](https://oaknut.andersnoren.se/)
 [![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=oaknut)
 
-Oaknut is a block theme designed to help you create Linktree-esque profile pages. Get up and running quickly with one of the 23 prebuilt theme styles, or create your own design with the 14 fonts and 8 button styles included in the theme. Oaknut is built to be fast, easy to use, and fun!
+Oaknut is a block theme designed to help you create Linktree-esque profile pages. Mix and match 21 color palettes and 14 font pairings to get up and running quickly, or create your own design with the 14 fonts and 8 button styles included in the theme. Oaknut is built to be fast, easy to use, and fun!
 
 ![Oaknut](https://github.com/andersnoren/oaknut/blob/main/screenshot.png)
 
