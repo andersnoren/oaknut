@@ -43,7 +43,7 @@
 				<div class="wp-block-buttons">
 					<!-- wp:button {"backgroundColor":"invalid","width":100,"className":"is-style-oaknut-drop-shadow"} -->
 					<div class="wp-block-button has-custom-width wp-block-button__width-100 is-style-oaknut-drop-shadow">
-						<a class="wp-block-button__link has-invalid-background-color has-background wp-element-button"><?php echo esc_html_x( 'Spreading doom and gloom on Twitter', 'Starter content link button', 'oaknut' ); ?></a></div>
+						<a class="wp-block-button__link has-invalid-background-color has-background wp-element-button"><?php echo esc_html_x( 'Spreading doom and gloom on Bluesky', 'Starter content link button', 'oaknut' ); ?></a></div>
 					<!-- /wp:button -->
 
 					<!-- wp:button {"backgroundColor":"invalid","width":100,"className":"is-style-oaknut-drop-shadow"} -->
@@ -71,7 +71,7 @@
 				<ul class="wp-block-social-links has-icon-color has-icon-background-color">
 					<!-- wp:social-link {"url":"#","service":"instagram"} /-->
 
-					<!-- wp:social-link {"url":"#","service":"twitter"} /-->
+					<!-- wp:social-link {"url":"#","service":"bluesky"} /-->
 
 					<!-- wp:social-link {"url":"#","service":"linkedin"} /-->
 				</ul>
