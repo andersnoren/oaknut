@@ -96,6 +96,24 @@ Source: https://fonts.google.com/specimen/Space+Grotesk
 
 == Changelog ==
 
+Version 1.1.0 (2026-12-13)
+-------------------------
+- Oaknut now requires WordPress 6.6 and PHP 7.2, and is tested with WordPress 7.2.
+- Split the style variations into 21 color palettes and 14 font pairings that can be mixed and matched in the Site Editor. Sites that have already chosen a style keep it.
+- Removed the Dieter color palette and the Scarlet Midnight, Fiscal Jungle, Vibe and Midnight font pairings, which were too close to others to stand on their own.
+- Improved contrast in the Royal, Domesticated Mango, Scarlet Midnight and Razzle Dazzle palettes. Button text and social icons in Royal, Domesticated Mango and Scarlet Midnight now use the background color, and the drop shadow button style follows the palette.
+- Added new patterns for link-in-bio pages: Profile with a cover image, Featured link, Link list with descriptions, Video or podcast, Latest posts and Contact. Profile with a cover image is also offered when replacing the home or front page template in the Site Editor.
+- Added a Card block style for the Group block.
+- Renamed the Starter content pattern to Profile.
+- Changes to templates and template parts, on sites where they haven't been modified in the Site Editor:
+	- Made the text in the profile page, the 404 page and the footer translatable, with no visual change.
+	- Added a main landmark to the profile page, so the skip link works there.
+	- Replaced the Twitter link and social icon on the profile page with Bluesky.
+	- The footer template part on the profile page can now be overridden by a child theme.
+- Registered the real weight range of each included font, with no visual change.
+- Removed outdated -webkit-clip-path prefixes.
+- Updated the license header and the stylesheet version.
+
 Version 1.0.3 (2026-11-03)
 -------------------------
 - Tested with WordPress 7.1.
@@ -115,6 +133,9 @@ Version 1.0 (2022-11-02)
 
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Requires WordPress 6.6. Separate color palettes and font pairings, six new link-in-bio patterns and translatable templates. Sites keep their chosen style.
 
 = 1.0.3 =
 Tested with WordPress 7.1.
