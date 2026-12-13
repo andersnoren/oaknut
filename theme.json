@@ -111,7 +111,7 @@
 					"fontFace": [
 						{
 							"fontFamily": "Dancing Script",
-							"fontWeight": "100 900",
+							"fontWeight": "400 700",
 							"fontStyle": "normal",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/dancing-script.woff2" ]
@@ -125,7 +125,7 @@
 					"fontFace": [
 						{
 							"fontFamily": "Edu QLD Beginner",
-							"fontWeight": "100 900",
+							"fontWeight": "400 700",
 							"fontStyle": "normal",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/edu-qld-beginner.woff2" ]
@@ -139,7 +139,7 @@
 					"fontFace": [
 						{
 							"fontFamily": "Figtree",
-							"fontWeight": "100 900",
+							"fontWeight": "300 900",
 							"fontStyle": "normal",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/figtree.woff2" ]
@@ -174,14 +174,14 @@
 					"fontFace": [
 						{
 							"fontFamily": "Libre Bodoni",
-							"fontWeight": "100 900",
+							"fontWeight": "400 700",
 							"fontStyle": "normal",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/libre-bodoni.woff2" ]
 						},
 						{
 							"fontFamily": "Libre Bodoni",
-							"fontWeight": "100 900",
+							"fontWeight": "400 700",
 							"fontStyle": "italic",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/libre-bodoni-italic.woff2" ]
@@ -195,14 +195,14 @@
 					"fontFace": [
 						{
 							"fontFamily": "Lora",
-							"fontWeight": "100 900",
+							"fontWeight": "400 700",
 							"fontStyle": "normal",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/lora.woff2" ]
 						},
 						{
 							"fontFamily": "Lora",
-							"fontWeight": "100 900",
+							"fontWeight": "400 700",
 							"fontStyle": "italic",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/lora-italic.woff2" ]
@@ -216,7 +216,7 @@
 					"fontFace": [
 						{
 							"fontFamily": "Recursive",
-							"fontWeight": "100 900",
+							"fontWeight": "300 1000",
 							"fontStyle": "normal",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/recursive.woff2" ]
@@ -230,14 +230,14 @@
 					"fontFace": [
 						{
 							"fontFamily": "Red Hat Mono",
-							"fontWeight": "100 900",
+							"fontWeight": "300 700",
 							"fontStyle": "normal",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/red-hat-mono.woff2" ]
 						},
 						{
 							"fontFamily": "Red Hat Mono",
-							"fontWeight": "100 900",
+							"fontWeight": "300 700",
 							"fontStyle": "italic",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/red-hat-mono-italic.woff2" ]
@@ -251,14 +251,14 @@
 					"fontFace": [
 						{
 							"fontFamily": "Red Hat Text",
-							"fontWeight": "100 900",
+							"fontWeight": "300 700",
 							"fontStyle": "normal",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/red-hat-text.woff2" ]
 						},
 						{
 							"fontFamily": "Red Hat Text",
-							"fontWeight": "100 900",
+							"fontWeight": "300 700",
 							"fontStyle": "italic",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/red-hat-text-italic.woff2" ]
@@ -272,7 +272,7 @@
 					"fontFace": [
 						{
 							"fontFamily": "Space Grotesk",
-							"fontWeight": "100 900",
+							"fontWeight": "300 700",
 							"fontStyle": "normal",
 							"fontStretch": "normal",
 							"src": [ "file:./assets/fonts/space-grotesk.woff2" ]

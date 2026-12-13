@@ -8,14 +8,14 @@
 	Author: Anders Norén
 	Author URI: https://andersnoren.se
 	Theme URI: https://andersnoren.se/teman/oaknut-wordpress-theme/
-	License: GNU General Public License version 2.0
-	License URI: http://www.gnu.org/licenses/gpl-2.0.html
-	Requires at least: 6.1
-	Requires PHP: 5.6
-	Tested up to: 7.1
+	License: GNU General Public License v2 or later
+	License URI: https://www.gnu.org/licenses/gpl-2.0.html
+	Requires at least: 6.6
+	Requires PHP: 7.2
+	Tested up to: 7.2
 
 	All files, unless otherwise stated, are released under the GNU General Public License
-	version 2.0 (http://www.gnu.org/licenses/gpl-2.0.html)
+	version 2.0 or later (https://www.gnu.org/licenses/gpl-2.0.html)
 
 /* --------------------------------------------------------------------------------------------- */
 
@@ -55,7 +55,6 @@ a { text-underline-offset: .15em; }
 
 .is-style-oaknut-shape-angle .wp-block-button__link,
 .is-style-oaknut-shape-angle .wp-block-social-link {
-	-webkit-clip-path: var( --oaknut-shape-angle );
 	clip-path: var( --oaknut-shape-angle );
 }
 
@@ -63,7 +62,6 @@ a { text-underline-offset: .15em; }
 
 .is-style-oaknut-shape-bevel .wp-block-button__link,
 .is-style-oaknut-shape-bevel .wp-block-social-link {
-	-webkit-clip-path: var( --oaknut-shape-bevel );
 	clip-path: var( --oaknut-shape-bevel );
 }
 
@@ -71,7 +69,6 @@ a { text-underline-offset: .15em; }
 
 .is-style-oaknut-shape-rabbet .wp-block-button__link,
 .is-style-oaknut-shape-rabbet .wp-block-social-link {
-	-webkit-clip-path: var( --oaknut-shape-rabbet );
 	clip-path: var( --oaknut-shape-rabbet );
 }
 
@@ -89,28 +86,24 @@ a { text-underline-offset: .15em; }
 /* Block Style: Chevron Left Shape */ 
 
 .is-style-oaknut-shape-chevron-left .wp-block-button__link {
-	-webkit-clip-path: var( --oaknut-shape-chevron-left );
 	clip-path: var( --oaknut-shape-chevron-left );
 }
 
 /* Block Style: Chevron Right Shape */ 
 
 .is-style-oaknut-shape-chevron-right .wp-block-button__link {
-	-webkit-clip-path: var( --oaknut-shape-chevron-right );
 	clip-path: var( --oaknut-shape-chevron-right );
 }
 
 /* Block Style: Pointed Shape */ 
 
 .is-style-oaknut-shape-pointed .wp-block-button__link {
-	-webkit-clip-path: var( --oaknut-shape-pointed );
 	clip-path: var( --oaknut-shape-pointed );
 }
 
 /* Block Style: Ribbon Shape */ 
 
 .is-style-oaknut-shape-ribbon .wp-block-button__link {
-	-webkit-clip-path: var( --oaknut-shape-ribbon );
 	clip-path: var( --oaknut-shape-ribbon );
 }
 

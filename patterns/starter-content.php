@@ -85,7 +85,7 @@
 		</div>
 		<!-- /wp:group -->
 
-		<!-- wp:template-part {"slug":"footer","theme":"oaknut","tagName":"footer","align":"full","className":"site-footer"} /-->
+		<!-- wp:template-part {"slug":"footer","tagName":"footer","align":"full","className":"site-footer"} /-->
 	</div>
 </div>
 <!-- /wp:cover -->
