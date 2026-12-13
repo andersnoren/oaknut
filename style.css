@@ -40,6 +40,13 @@ a { text-underline-offset: .15em; }
 /* Blocks
 /* ------------------------------------------- */
 
+/* PATTERNS */
+
+/* Sections from the theme's patterns fill the width of the vertical stack on the profile page. */
+.is-layout-flex.is-vertical > .oaknut-section {
+	align-self: stretch;
+}
+
 /* BLOCK: SHARED */
 
 /* Block Style: Drop Shadow */ 

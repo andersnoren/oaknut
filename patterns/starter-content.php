@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Starter content
+ * Title: Profile
  * Description: A profile page with a logo, the site title, a short bio, four link buttons and social icons.
  * Slug: oaknut/starter-content
  * Categories: oaknut

@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"title": "Card",
+	"slug": "card",
+	"blockTypes": [ "core/group" ],
+	"styles": {
+		"border": {
+			"color": "currentColor",
+			"radius": "12px",
+			"style": "solid",
+			"width": "2px"
+		},
+		"spacing": {
+			"padding": {
+				"top": "var:preset|spacing|40",
+				"right": "var:preset|spacing|40",
+				"bottom": "var:preset|spacing|40",
+				"left": "var:preset|spacing|40"
+			}
+		}
+	}
+}
