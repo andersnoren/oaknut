@@ -1,5 +1,5 @@
 {
-	"title": "Royal",
+	"title": "Night Shift",
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 2,
 	"settings": {
@@ -7,20 +7,15 @@
 			"palette": [
 				{
 					"slug": "foreground",
-					"color": "#d68092",
+					"color": "#fff",
 					"name": "Foreground"
 				},
 				{
 					"slug": "background",
-					"color": "#161878",
+					"color": "#61045F",
 					"name": "Background"
 				}
 			]
-		},
-		"custom": {
-			"color": {
-				"button-accent": "var(--wp--preset--color--foreground)"
-			}
 		}
 	},
 	"styles": {
@@ -31,16 +26,16 @@
 				}
 			}
 		},
+		"color": {
+			"gradient": "linear-gradient(45deg, #AA076B 0%, #61045F 100%)"
+		},
 		"elements": {
 			"button": {
 				"color": {
-					"background": "white",
-					"text": "var(--wp--preset--color--background)"
+					"text": "var(--wp--preset--color--background)",
+					"background": "var(--wp--preset--color--foreground)"
 				}
 			}
-		},
-		"typography": {
-			"fontFamily": "var(--wp--preset--font-family--red-hat-text)"
 		}
 	}
 }

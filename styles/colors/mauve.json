@@ -1,9 +1,9 @@
 {
-    "title": "Mauve",
+	"title": "Mauve",
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
-    "version": 2,
-    "settings": {
-        "color": {
+	"version": 2,
+	"settings": {
+		"color": {
 			"palette": [
 				{
 					"slug": "foreground",
@@ -16,12 +16,6 @@
 					"name": "Background"
 				}
 			]
-		}
-    },
-	"styles": {
-		"typography": {
-			"fontFamily": "var(--wp--preset--font-family--edu-qld-beginner)",
-			"fontSize": "var(--wp--preset--font-size--large)"
 		}
 	}
 }

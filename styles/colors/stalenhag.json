@@ -1,5 +1,5 @@
 {
-	"title": "Razzle Dazzle",
+	"title": "Stålenhag",
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 2,
 	"settings": {
@@ -7,21 +7,15 @@
 			"palette": [
 				{
 					"slug": "foreground",
-					"color": "#D2019A",
+					"color": "#1c3e85",
 					"name": "Foreground"
 				},
 				{
 					"slug": "background",
-					"color": "#f7f6f6",
+					"color": "#fcd552",
 					"name": "Background"
 				}
 			]
-		}
-	},
-	"styles": {
-		"typography": {
-			"fontFamily": "var(--wp--preset--font-family--dancing-script)",
-			"fontSize": "var(--wp--preset--font-size--large)"
 		}
 	}
 }

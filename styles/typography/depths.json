@@ -1,0 +1,19 @@
+{
+	"title": "Depths",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"styles": {
+		"blocks": {
+			"core/site-title": {
+				"typography": {
+					"fontSize": "48px",
+					"fontWeight": "900",
+					"letterSpacing": "-0.02em"
+				}
+			}
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--recursive)"
+		}
+	}
+}

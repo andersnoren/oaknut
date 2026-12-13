@@ -1,0 +1,11 @@
+{
+	"title": "Rare Delight",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"styles": {
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--red-hat-mono)",
+			"fontSize": "var(--wp--preset--font-size--small)"
+		}
+	}
+}

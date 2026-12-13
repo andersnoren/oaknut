@@ -1,0 +1,18 @@
+{
+	"title": "Roseanna",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontWeight": "900"
+				}
+			}
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--recursive)",
+			"fontWeight": "600"
+		}
+	}
+}

@@ -1,23 +1,7 @@
 {
-    "title": "Massimo",
+	"title": "Massimo",
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
-    "version": 2,
-    "settings": {
-        "color": {
-			"palette": [
-				{
-					"slug": "foreground",
-					"color": "#000",
-					"name": "Foreground"
-				},
-				{
-					"slug": "background",
-					"color": "#FFF",
-					"name": "Background"
-				}
-			]
-		}
-    },
+	"version": 2,
 	"styles": {
 		"blocks": {
 			"core/site-title": {

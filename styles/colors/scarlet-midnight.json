@@ -1,5 +1,5 @@
 {
-	"title": "Domesticated Mango",
+	"title": "Scarlet Midnight",
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 2,
 	"settings": {
@@ -7,12 +7,12 @@
 			"palette": [
 				{
 					"slug": "foreground",
-					"color": "#f17a2e",
+					"color": "#fc0947",
 					"name": "Foreground"
 				},
 				{
 					"slug": "background",
-					"color": "#20372b",
+					"color": "#100034",
 					"name": "Background"
 				}
 			]
@@ -24,9 +24,6 @@
 		}
 	},
 	"styles": {
-		"typography": {
-			"fontFamily": "var(--wp--preset--font-family--recursive)"
-		},
 		"elements": {
 			"button": {
 				"color": {

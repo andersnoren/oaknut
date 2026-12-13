@@ -1,9 +1,9 @@
 {
-    "title": "Depths",
+	"title": "Depths",
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
-    "version": 2,
-    "settings": {
-        "color": {
+	"version": 2,
+	"settings": {
+		"color": {
 			"palette": [
 				{
 					"slug": "foreground",
@@ -17,19 +17,12 @@
 				}
 			]
 		}
-    },
+	},
 	"styles": {
 		"blocks": {
 			"core/social-links": {
 				"color": {
 					"text": "var(--wp--preset--color--background)"
-				}
-			},
-			"core/site-title": {
-				"typography": {
-					"fontSize": "48px",
-					"fontWeight": "900",
-					"letterSpacing": "-0.02em"
 				}
 			}
 		},
@@ -49,9 +42,6 @@
 					"text": "#F2C94C"
 				}
 			}
-		},
-		"typography": {
-			"fontFamily": "var(--wp--preset--font-family--recursive)"
 		}
 	}
 }
