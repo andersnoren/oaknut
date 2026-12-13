@@ -1,6 +1,7 @@
 <?php
 /**
- * Title: Starter content for the theme.
+ * Title: Starter content
+ * Description: A profile page with a logo, the site title, a short bio, four link buttons and social icons.
  * Slug: oaknut/starter-content
  * Categories: oaknut
  */
@@ -29,7 +30,7 @@
 					<!-- wp:site-title {"textAlign":"center","isLink":false} /-->
 
 					<!-- wp:paragraph {"align":"center"} -->
-					<p class="has-text-align-center">Design studio in Stockholm.</p>
+					<p class="has-text-align-center"><?php echo esc_html_x( 'Design studio in Stockholm.', 'Starter content bio', 'oaknut' ); ?></p>
 					<!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
@@ -42,27 +43,22 @@
 				<div class="wp-block-buttons">
 					<!-- wp:button {"backgroundColor":"invalid","width":100,"className":"is-style-oaknut-drop-shadow"} -->
 					<div class="wp-block-button has-custom-width wp-block-button__width-100 is-style-oaknut-drop-shadow">
-						<a class="wp-block-button__link has-invalid-background-color has-background wp-element-button">Spreading
-							doom and gloom on Twitter</a></div>
+						<a class="wp-block-button__link has-invalid-background-color has-background wp-element-button"><?php echo esc_html_x( 'Spreading doom and gloom on Twitter', 'Starter content link button', 'oaknut' ); ?></a></div>
 					<!-- /wp:button -->
 
 					<!-- wp:button {"backgroundColor":"invalid","width":100,"className":"is-style-oaknut-drop-shadow"} -->
 					<div class="wp-block-button has-custom-width wp-block-button__width-100 is-style-oaknut-drop-shadow">
-						<a class="wp-block-button__link has-invalid-background-color has-background wp-element-button">Distracting
-							myself on Twitch</a></div>
+						<a class="wp-block-button__link has-invalid-background-color has-background wp-element-button"><?php echo esc_html_x( 'Distracting myself on Twitch', 'Starter content link button', 'oaknut' ); ?></a></div>
 					<!-- /wp:button -->
 
 					<!-- wp:button {"backgroundColor":"invalid","width":100,"className":"is-style-oaknut-drop-shadow"} -->
 					<div class="wp-block-button has-custom-width wp-block-button__width-100 is-style-oaknut-drop-shadow">
-						<a class="wp-block-button__link has-invalid-background-color has-background wp-element-button">Half-heartedly
-							posting stuff on Instagram</a></div>
+						<a class="wp-block-button__link has-invalid-background-color has-background wp-element-button"><?php echo esc_html_x( 'Half-heartedly posting stuff on Instagram', 'Starter content link button', 'oaknut' ); ?></a></div>
 					<!-- /wp:button -->
 
 					<!-- wp:button {"backgroundColor":"invalid","width":100,"className":"is-style-oaknut-drop-shadow"} -->
 					<div class="wp-block-button has-custom-width wp-block-button__width-100 is-style-oaknut-drop-shadow">
-						<a class="wp-block-button__link has-invalid-background-color has-background wp-element-button">Showing
-							my
-							age on TikTok</a></div>
+						<a class="wp-block-button__link has-invalid-background-color has-background wp-element-button"><?php echo esc_html_x( 'Showing my age on TikTok', 'Starter content link button', 'oaknut' ); ?></a></div>
 					<!-- /wp:button -->
 				</div>
 				<!-- /wp:buttons -->
